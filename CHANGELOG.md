@@ -2,6 +2,10 @@
 
 All notable changes to NeonSec Academy are documented here.
 
+## [1.0.39-alpha.1] - 2026-12-26
+
+- Update vulnerable dependencies (security fixes).
+
 ## [1.0.38] - 2026-10-24
 
 - Update the reviewed dependencies and retain the recorded security compatibility fixes.
